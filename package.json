@@ -13,15 +13,15 @@
     "test:ui": "vitest --ui"
   },
   "dependencies": {
-    "@clerk/nextjs": "^7.9.25",
+    "@clerk/nextjs": "^7.10.10",
     "@react-pdf/renderer": "^4.5.1",
-    "@supabase/supabase-js": "^2.119.0",
+    "@supabase/supabase-js": "^2.119.2",
     "lightningcss": "^1.32.0",
-    "lucide-react": "^1.70.0",
+    "lucide-react": "^1.83.0",
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "recharts": "^3.10.1",
+    "recharts": "^3.11.2",
     "stripe": "^22.0.0",
     "zustand": "^5.1.0"
   },
@@ -29,7 +29,7 @@
     "@tailwindcss/postcss": "^4",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.8",
+    "@testing-library/user-event": "^14.6.13",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
